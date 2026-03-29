@@ -1,9 +1,11 @@
-# text_rank
+# text-rank
 
-TextRank algorithm for keyword and sentence extraction from text
+TextRank algorithm for keyword extraction and summarization.
+
+## Usage
 
 ```bash
 python3 text_rank.py test
 ```
 
-Zero deps. Python 3.8+.
+Zero dependencies. Python 3.8+.
